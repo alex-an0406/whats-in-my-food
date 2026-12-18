@@ -1,0 +1,39 @@
+{
+  "model": "gemini-3.5-flash",
+  "reply": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "{\"table_found\": false}",
+              "thoughtSignature": "EokDCoYDAWkUfRNofuRDH6zn0DtjjD091qmg9AHyMhdxl5bki1SqjQOgiZ7Gw+Ozjw83P/HooBRC4dlvj6yCH4PoqSlDjYEp3zKlXHp0T9EZdSboitBAL4FKMuqwNg7aTfSpiXf/jEhux0uTKZ3hmGYnTWkJiq/RuoAvBCBbPgEq6bVFQoyJc8R8hQ8b3lya3AzhraH7aiz+c6TAvddWKgP83Lm7taj/zjnrsKA2AkHbtOnqIfTiI4zvehFp1HRyh8bGO5JSUUVP3GwLiARApRejr2NyaAbX514V2WtHX9H70IPUhpSc5EFRM2JnQiSyfdFHQJlVYsL7u3y5ZRbmZZPA8h8KHvPcjepaKmt1aVKHoGhtS11Ay2tkNxUbINV1y+u6YixeERSNjIZ3LwZBEOdl/spQIh4h09qg6CWQCE5gNOpfmnZEfyoUbILxhS47AKX/MwuHTCEXXS0pxhQBSROs4cZqyt96cB/o+GSnv2An4DnN4Kqki3p7+BXAUmDeedlkG5oExW4yMDDS"
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 1517,
+      "candidatesTokenCount": 7,
+      "totalTokenCount": 1589,
+      "promptTokensDetails": [
+        {
+          "modality": "IMAGE",
+          "tokenCount": 1064
+        },
+        {
+          "modality": "TEXT",
+          "tokenCount": 453
+        }
+      ],
+      "thoughtsTokenCount": 65,
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.6-flash",
+    "responseId": "9X7VauvjM43ZytMPoYDD8Ag"
+  }
+}
